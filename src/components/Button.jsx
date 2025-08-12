@@ -8,7 +8,7 @@ const Button = ({ text, className, id }) => {
 
         const target = document.getElementById("counter");
 
-        if (target & id) {
+        if (target && id) {
           const offset = window.innerHeight * 0.15;
 
           const top =
