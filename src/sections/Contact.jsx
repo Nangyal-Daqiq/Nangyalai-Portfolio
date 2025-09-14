@@ -1,9 +1,10 @@
 import TitleHeader from "../components/TitleHeader";
 import ContactExperience from "../components/ContactExperience";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
 
 const Contact = () => {
+  const formRef = useRef(null);
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -20,14 +21,23 @@ const Contact = () => {
     e.preventDefault();
     // Handle form submission logic here (e.g., send data to an API or email service)
 
+    setLoading(true);
+
     try {
+      await emailjs.sendForm(
+        import.meta.env.VITE_APP_EMAILJS_SERVICE_ID,
+        import.meta.env.VITE_APP_EMAILJS_TEMPLATE_ID,
+        formRef.current,
+        import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY
+      );
+
+      // Reset form after submission
+      setFormData({ name: "", email: "", message: "" });
     } catch (error) {
       console.log("EMAILJS ERROR,", error);
     } finally {
       setLoading(false);
     }
-    // Reset form after submission
-    setFormData({ name: "", email: "", message: "" });
   };
 
   return (
@@ -45,6 +55,7 @@ const Contact = () => {
               <form
                 onSubmit={handleSubmit}
                 className="w-full flex flex-col gap-7"
+                ref={formRef}
               >
                 <div>
                   <label className="text-white-50 font-semibold" htmlFor="name">
