@@ -1,4 +1,3 @@
-import React from "react";
 import { words } from "../constants/index";
 import Button from "../components/Button";
 import HeroExperience from "../components/HeroModels/HeroExperience";
