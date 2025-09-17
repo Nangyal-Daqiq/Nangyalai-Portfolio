@@ -9,13 +9,13 @@ const ShowcaseSection = () => {
   const sectionRef = useRef(null);
   const project1Ref = useRef(null);
   const project2Ref = useRef(null);
-  const project3Ref = useRef(null);
+  // const project3Ref = useRef(null);
 
   useGSAP(() => {
     const projects = [
       project1Ref.current,
       project2Ref.current,
-      project3Ref.current,
+      // project3Ref.current,
     ];
 
     projects.forEach((card, index) => {
@@ -51,7 +51,7 @@ const ShowcaseSection = () => {
           {/* {LEFT} */}
           <div className="first-project-wrapper" ref={project1Ref}>
             <div className="image-wrapper">
-              <img src="/images/project1.png" alt="Ryde" />
+              <img src="/images/Game-hub.png" alt="Game-hub" />
             </div>
             <div className="text-content">
               <h2>
@@ -68,21 +68,27 @@ const ShowcaseSection = () => {
           {/* {RIGHT} */}
           <div className="project-list-wrapper overflow-hidden">
             <div className="project" ref={project2Ref}>
-              <div className="image-wrapper bg-[#ffefdb]">
+              <div className="image-wrapper">
                 <img
-                  src="/images/project2.png"
+                  src="/images/Nancloud.png"
                   alt="Library Management Platform"
                 />
               </div>
-              <h2>Library Management Platform</h2>
+              <div className="text-content">
+                <h2>Library Management Platform</h2>
+                <p className="text-white-50 md:text-xl">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet,
+                  libero.
+                </p>
+              </div>
             </div>
 
-            <div className="project" ref={project3Ref}>
+            {/* <div className="project" ref={project3Ref}>
               <div className="image-wrapper bg-[#ffe7eb]">
                 <img src="/images/project3.png" alt="YC Directory" />
               </div>
               <h2>YC Directory - A Startup Showcase App</h2>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>
