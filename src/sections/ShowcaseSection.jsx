@@ -50,13 +50,19 @@ const ShowcaseSection = () => {
         <div className="showcaselayout">
           {/* {LEFT} */}
           <div className="first-project-wrapper" ref={project1Ref}>
-            <div className="image-wrapper">
+            <div className="image-wrapper hover:scale-103 transition-transform duration-500">
               <img src="/images/Game-hub.png" alt="Game-hub" />
             </div>
             <div className="text-content">
               <h2>
-                On-Demand Rides Made simple with a Powerful, User-Friendly App
-                called Ryde
+                <a
+                  href="https://game-hub-theta-mocha-48.vercel.app/"
+                  target="_blank"
+                  className="hover:text-gray-400 transition-colors duration-400"
+                >
+                  On-Demand Rides Made simple with a Powerful, User-Friendly App
+                  called Ryde
+                </a>
               </h2>
               <p className="text-white-50 md:text-xl">
                 An app built with React Native, Expo, & TailwindCSS for a fast,
