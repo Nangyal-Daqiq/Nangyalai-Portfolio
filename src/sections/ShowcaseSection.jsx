@@ -60,12 +60,11 @@ const ShowcaseSection = () => {
                   target="_blank"
                   className="hover:text-gray-400 transition-colors duration-400"
                 >
-                  On-Demand Rides Made simple with a Powerful, User-Friendly App
-                  called Ryde
+                  A Powerful and User-Friendly Video Game Discovery Application
                 </a>
               </h2>
               <p className="text-white-50 md:text-xl">
-                An app built with React Native, Expo, & TailwindCSS for a fast,
+                An app built with React, TypeScript, & Chakra UI for a fast,
                 user-friendly experience.
               </p>
             </div>
@@ -74,17 +73,25 @@ const ShowcaseSection = () => {
           {/* {RIGHT} */}
           <div className="project-list-wrapper overflow-hidden">
             <div className="project" ref={project2Ref}>
-              <div className="image-wrapper">
+              <div className="image-wrapper hover:scale-103 transition-transform duration-500">
                 <img
                   src="/images/Nancloud.png"
                   alt="Library Management Platform"
                 />
               </div>
               <div className="text-content">
-                <h2>Library Management Platform</h2>
+                <h2>
+                  <a
+                    href="https://nancloud.vercel.app/"
+                    target="_blank"
+                    className="hover:text-gray-400 transition-colors duration-400"
+                  >
+                    Nancloud - A Cloud Hosting Platform
+                  </a>
+                </h2>
                 <p className="text-white-50 md:text-xl">
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet,
-                  libero.
+                  A Responsive and Fast Cloud Hosting Website built using the
+                  Mobile-First approach to ensure Usability and Satisfaction.
                 </p>
               </div>
             </div>
