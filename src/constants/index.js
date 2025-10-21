@@ -149,8 +149,8 @@ const expCards = [
   {
     review:
       "Nangyalai brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.",
-    imgPath: "/images/exp1.png",
-    logoPath: "/images/logo1.png",
+    imgPath: "/images/logocellco.png",
+    logoPath: "/images/logocellco.png",
     title: "Frontend Developer",
     date: "December 2021 - Present",
     responsibilities: [
@@ -162,8 +162,8 @@ const expCards = [
   {
     review:
       "Nangyalai’s contributions to DABS's web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
-    imgPath: "/images/exp2.png",
-    logoPath: "/images/logo2.png",
+    imgPath: "/images/logoDabs.png",
+    logoPath: "/images/logoDabs.png",
     title: "Frontend Developer",
     date: "September 2020 - October 2021",
     responsibilities: [
@@ -175,8 +175,8 @@ const expCards = [
   {
     review:
       "Nangyalai’s work on ARM’s website brought a high level of quality and efficiency. He delivered solutions that enhanced our website experience & meet our product goals.",
-    imgPath: "/images/exp3.png",
-    logoPath: "/images/logo3.png",
+    imgPath: "/images/logoArm.png",
+    logoPath: "/images/logoArm.png",
     title: "Web Developer",
     date: "August 2019 - August 2020",
     responsibilities: [
