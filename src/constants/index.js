@@ -154,9 +154,8 @@ const expCards = [
     title: "Frontend Developer",
     date: "December 2021 - Present",
     responsibilities: [
-      "Developed and maintained responsive, high performance web apps using HTML & CSS, TypeScript, and React.",
-      "Wrote clean, efficient, and reusable JavaScript/TypeScript code.",
-      "Improved front-end performance by 15% and ensured cross-browser compatibility.",
+      "Maintaining responsive, multi-page e-commerce websites using HTML, CSS, JavaScript and React, ensuring optimal performance across desktop and mobile devices.",
+      "Building responsive UI components across 20+ product categories, and handling 5K+ monthly transactions with zero reported UI errors.",
     ],
   },
   {
@@ -167,9 +166,9 @@ const expCards = [
     title: "Frontend Developer",
     date: "September 2020 - October 2021",
     responsibilities: [
-      "Contributed to the migration of a legacy codebase to a React and TypeScript stack.",
-      "Worked with backend engineers to integrate APIs seamlessly with the frontend.",
-      "Developed reusable components and styled interfaces using Tailwind CSS and Chakra UI.",
+      "Developed user dashboards and e-billing interfaces serving 50K+ monthly active users across multiple regions.",
+      "Improved overall page load speed by 48% and reduced bounce rate from 62% → 37%.",
+      "Implemented multilingual support (English, Dari, Pashto), reducing translation-related issues by 80%.",
     ],
   },
   {
@@ -180,8 +179,8 @@ const expCards = [
     title: "Web Developer",
     date: "August 2019 - August 2020",
     responsibilities: [
-      "Collaborated closely with UI/UX designers to deliver pixel-perfect, responsive interfaces.",
-      "Improved app performance and user experience by 10% through code optimization and testing.",
+      "Implemented dynamic service with reusable React components, decreasing development time for new pages by 40%.",
+      "Improved SEO and meta-tag architecture, increasing organic search visibility by 26% in three months.",
       "Coordinated with the product team to implement features based on feedback.",
     ],
   },
